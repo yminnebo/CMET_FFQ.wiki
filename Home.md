@@ -9,7 +9,7 @@ Before analyzing the data, you will need to extract it by following the steps ou
 After extracting the data, you have two options for analysis: a short route and a longer, more analytical route.
 
 ### Short Route
-The short route involves just 3 steps to retrieve a personalized in vitro protocol that includes individualized media, transit times, and eating patterns.
+The short route involves just 3 steps to retrieve a personalised <i>in vitro</i> protocol that includes individualised media, transit times, and eating patterns. Please click on the following link to follow the steps [2. Short route](https://github.com/yminnebo/CMET_FFQ/wiki/2.-Short-route,-retrieve-individualised-protocol)
 
 ### Longer Route
 The longer route allows you to visualize and interpret the personalized data and provides more opportunities for exploration and analysis.
