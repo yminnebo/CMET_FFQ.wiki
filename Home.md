@@ -15,4 +15,4 @@ The short route involves just 3 steps to retrieve a personalised <i>in vitro</i>
 The longer route allows you to visualize and interpret the personalized data and provides more opportunities for exploration and analysis.
 
 ## Need Help?
-If you require any assistance, don't hesitate to contact cmet.ffq@ugent.be.
+If you require any assistance, check out the [troubleshooting](https://github.com/yminnebo/CMET_FFQ/wiki/Troubleshooting) page. If you need more, then you can contact cmet.ffq@ugent.be.
