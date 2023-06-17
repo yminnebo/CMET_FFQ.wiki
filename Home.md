@@ -1,6 +1,6 @@
 Welcome to the CMET FFQ wiki!
 
-This wiki provides guidance on how to automatically analyse food data derived from a food frequency questionnaire (FFQ) using the CMET FFQ package. If you use this package, please cite the PhD thesis of Yorick Minnebo: Minnebo, Y. (2023). A microbial world of difference: from unravelling individualising gut microbial characteristics to its applications in the development of novel in vitro research. PhD thesis, Ghent University, Belgium.
+This wiki provides guidance on how to automatically analyse food data derived from a food frequency questionnaire (FFQ) using the CMET FFQ package. If you use this package, please cite the PhD thesis of Yorick Minnebo: Minnebo, Y. (2023). A microbial world of difference: from unravelling individualising gut microbial characteristics to its applications in the development of novel _in vitro_ research. PhD thesis, Ghent University, Belgium.
 
 ## Getting Started
 Before analysing the data, you will need to extract it by following the steps outlined in [1. Data Extraction](https://github.com/yminnebo/CMET_FFQ/wiki/1.-Data-Extraction).
