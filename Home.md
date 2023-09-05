@@ -12,4 +12,4 @@ After extraction, the pipeline involves just 3 steps to retrieve a personalised 
 There are also more functions available to visualise and interpret the personalised data, which provides more opportunities for exploration and analysis.
 
 ## Need Help?
-If you require any assistance, check out the [Troubleshooting](https://github.com/yminnebo/CMET_FFQ/wiki/Troubleshooting) page. If you need more, then you can contact cmet.ffq@ugent.be.
+If you require any assistance, check out the [Troubleshooting](https://github.com/yminnebo/CMET_FFQ/wiki/Troubleshooting) page. If you didnt find your answer, file your questions in [Issues](https://github.com/yminnebo/CMET_FFQ/issues).
